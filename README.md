@@ -3,7 +3,7 @@
   ## **<div align="center">Hello, I'm Bereket  👋</div>**  
   
 
-### <div align="center">Passionate programmer and computer science student who thrives on innovation, creativity, and problem-solving.</div>  
+### <div align="center">Passionate programmer and computer science graduate who thrives on innovation, creativity, and problem-solving.</div>  
   
 
 <br/>  
